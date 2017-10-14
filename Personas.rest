@@ -89,7 +89,7 @@ Frequent CB Viewer *(Jane)*
 
 Newcomer *(James)*
 ~~~~~~~~~~~~~~~~~~~
-.. image:: https://cdn.pixabay.com/photo/2012/04/01/17/43/boy-23714_960_720.png
+.. image:: https://s1.postimg.org/11a4tjz6zz/image.png
 
 * **Name:** Kirito-sama
 * **Job:** High School Senior
