@@ -143,7 +143,7 @@ Artist (Ahalya)
 * **Job**: Graphic designer at an advertising agency, does freelance art commissions on the side.
 * **Location**: Singapore
 * **Income**: $60,000 a year
-* **Age:**26
+* **Age:** 26
 * **Hobbies:** Drawing, watching anime, watching chorus battles, Listening to K-pop, reading
 * **Typical day**: 
 
