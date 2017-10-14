@@ -1,3 +1,7 @@
+Notes
+~~~~~~~~~~~~~~~~~~~
+These personas are written based on the fact that almost all of our potential users are YouTubers. Thus, the names of the personas are actually their usernames, and the pictures are their avatars. Most users tend to use drawings for their avatars instead of their actual faces for privacy, and our personas simulate that.
+
 Judge *(Jamie)*
 ~~~~~~~~~~~~~~~~~~~
 .. image:: https://yt3.ggpht.com/-k8owp2BBud4/AAAAAAAAAAI/AAAAAAAAAAA/WfagNWBmd9U/s288-c-k-no-mo-rj-c0xffffff/photo.jpg
@@ -36,3 +40,49 @@ Judge *(Jamie)*
   - friends she can communicate with
   - internet to stay connected with her friends 
   - a place to showcase her singing
+
+Frequent CB Viewer *(Jane)*
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.. image:: https://s1.postimg.org/13df8rsz4v/37104-1girl-black-hair-blush-green-eyes-instrument.4ef764d2c6672.jpg
+
+* **Name:** Aika
+* **Job:** College Student at Boston University SAR - Speech, Language, and Hearing Sciences Major
+* **Age:** 21
+* **Income:** $3000/year
+* **Location:** Boston, Massachusetts
+* **Hobbies/Interests:** Listening to music, creating soundtracks on GarageBand, reading dystopian novels, learning Asian languages, baking
+* **Typical day:**
+
+  - Dorms on college campus on weekdays, attending class whenever necessary
+  - Goes home on the weekends to help out at her family's restaurant
+  - Occasionally messes around in GarageBand to create soundtracks. She does mainly for fun and does not have any formal musical background.
+  - Listens to instrumental covers of anime songs on YouTube while doing homework and studying
+  - Spends most of her leisure listening to covers of Jpop songs on YouTube
+    + Follows a lot of music-related YouTube channels, including those run by chorus battle hosts, that accumulated over the years
+    + Tries to be up-to-date with recent uploads
+    + Shares videos with her friends in real life, even though they don't really listen to the same kind of music 
+
+* **Common Questions, Tasks, Frustrations:**
+
+  - Has trouble finding promotion videos for upcoming chorus battles because they don't show up in her YouTube suggestion feed and she is not subscribed to the new channel
+  - Can't find most chorus battle entries until after a round is over
+  - Doesn't get notifications for most chorus battle submissions because the entries are uploaded on YouTube channels that she doesn't subscribe to
+  - Can't remember the themes for each round of the chorus battles, and the video submissions' descriptions aren't that helpful
+
+* **Interaction:**
+
+  - Communicates with the YouTubers she really admires through comments on their most recent covers. Some of the YouTubers are participants in chorus battles.
+  - She mainly comments to support her favorite content creators
+
+* **Attitude/Belief:**
+
+  - She doesn't think she would ever become a YouTube creator herself, but she appreciates the people who are
+  - Believes it is important to give positive feedback as soon as she listens to her favorite YouTubers' covers
+  - Very positive personality overall. Does not tolerate flaming.
+
+* **Needs**
+
+  - New musical content on YouTube for entertainment and to keep her sane while studying
+  - Ways to keep up with as many ongoing chorus battles as possible
+  - Better ways to communicate with YouTubers other than through comments
+  - To connect with other chorus battle viewers and fanatics instead of sharing music with her irl friends who don't have the same taste in music.
