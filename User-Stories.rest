@@ -1,0 +1,52 @@
+Newcomer (Jane)
+~~~~~~~~~~~~~~~~~~
+* As a newcomer, I want to search for teams with open positions, so that I can decide on what teams I could potentially join.
+* As a newcomer, I want to filter teams by their open positions, so that I can find a role that suits my interests and skill set.
+* As a newcomer, I want to post my portfolio online, so that I can impress teams who are looking for another member.
+* As a newcomer, I want to submit a short clip of my singing, so that I can demonstrate my skills to a specific team who is short of a singer.
+* As a newcomer, I want to ask veteran chorus battlers questions, so that I can become better informed about the community and learn what it takes to be in a chorus battle.
+* As a newcomer, I want to communicate with other newcomers, so that I can make friends who are in the same situation as I am and potentially form a team amongst ourselves.
+* As a newcomer, I want to search for upcoming chorus battles and their deadlines, so that I am informed of when I need to join a team by.
+* As a newcomer, I want to be notified when a new team with open positions is formed, so I can add that option to my list of possible teams to join. 
+* As a newcomer, I want to follow teams that are participating in an upcoming chorus battle, so that I can stay up-to-date with the teams that pique my interest.
+* As a newcomer, I want to be notified when a team that I follow is no longer looking for a role that I am interested in, so that I can cross that option off my list of possible teams to join.
+
+Viewer (James)
+~~~~~~~~~~~~~~~~~~
+* As a viewer, I want to make an account if I do not have one, so that I have more access to the website.
+* As a viewer, I want to login, so that I can save my progress on the website.
+* As a viewer, I want to comment on chorus battles, so that I can express my opinion in something that I am interested in.
+* As a viewer, I want to be able to message other users, so that I can contact someone in the same community.
+* As a viewer, I want to be able to see all of the chorus battles that are happening, so that I can pick which to watch.
+* As a viewer, I want to select my interests on the website, so that I can see specific chorus battles that I enjoy more.
+* As a viewer, I want to read more about the participants in the chorus battles, so that I am more familiar with their work.
+* As a viewer, I want to be able to search for users, posts, and chorus battles, so that I can easily find specific things.
+* As a viewer, I want to subscribe to chorus battles, so I can keep up with updates.
+* As a viewer, I want to see all updates from chorus battles in one dashboard, so I spend less time searching through each chorus battle looking for new things.
+
+Judge (Jamie)
+~~~~~~~~~~~~~~~~~~
+* As a judge, I want to be able to post my chorus battle so that I can get people to join.
+* As a judge, I want to be able to specify rules and themes for the chorus battle so I can regulate the competition.
+* As a judge, I want to be able to specify deadlines so that I can inform participants and regulate the competition.
+* As a judge, I want to limit the maximum number of team members so that I can make the competition fair.
+* As a judge, I want to be able to see the teams that are formed so that I can organize and judge them more quickly.
+* As a judge, I want to be able to set a grace period after the deadline so that I can deduct points for late submissions
+* As a judge, I want to see all the entries submitted so that I can judge them.
+* As a judge, I want to know how engaged the participants are so that I can improve future chorus battles.
+* As a judge, I want to send out notification to participants so that I can post results or any changes to the rules.
+* As a judge, I want to have a custom rubric to grade entries so that I can judge each entry fairly.
+* As a judge, I want to be able to remove members or teams from groups so that disqualify teams that break the rules.
+
+Singer (Ahalya)
+~~~~~~~~~~~~~~~~~~
+* As a singer, I want to be able to present a demo of my voice so that people can potential collaborators can hear my vocal skill.
+* As a singer, I want to write a brief biography about myself on my portfolio so that people can get a sense of my musical background and experience participating in chorus battles.
+* As a singer, I want the ability to classify my voice type (e.g., soprano, baritone, tenor) so that potential collaborators can see my vocal range.
+* As a singer, I want to be able to easily find people who can mix my audio so that my covers come out as high quality.
+* As a singer, I want to embed videos and/or audio recordings of my covers onto my portfolio so that I can present my best previous work to competition organizers and potential collaborators.
+* As a singer, I want to be able to display the previous chorus battles I have participated in so that people can see my experience in the community.
+* As a singer, I want to be able to quickly filter through the profiles of other singers by their vocal range so that I can find singers with a certain type of voice to join my chorus.
+* As a singer, I want to display on the top of my profile a summary of my accomplishments so that I can better catch the eye of people looking to form teams.
+* As a singer, I want to be able to indicate whether I am currently seeking a group to join so that people can find me when searching for available singers to join their group.
+* As a singer, I want to be able to be notified of new competitions I might be interested in participating in and their deadlines so that I can start preparing my submission early. 
