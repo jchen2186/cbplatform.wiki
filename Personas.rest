@@ -1,7 +1,6 @@
 Judge *(Jamie)*
 ~~~~~~~~~~~~~~~~~~~
-.. image:: https://yt3.ggpht.com/-k8owp2BBud4/AAAAAAAAAAI/AAAAAAAAAAA/WfagNWBmd9U/s48-c-k-no-mo-rj-c0xffffff/photo.jpg
-   :target: https://yt3.ggpht.com/-k8owp2BBud4/AAAAAAAAAAI/AAAAAAAAAAA/WfagNWBmd9U/s48-c-k-no-mo-rj-c0xffffff/photo.jpg
+.. image:: https://yt3.ggpht.com/-k8owp2BBud4/AAAAAAAAAAI/AAAAAAAAAAA/WfagNWBmd9U/s288-c-k-no-mo-rj-c0xffffff/photo.jpg
 
 * **Name:** MoonSong1
 * **Job:** College Student - Literature Major
