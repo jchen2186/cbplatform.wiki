@@ -186,24 +186,35 @@ Animator *(Vincent)*
 * **Income**: 0
 * **Location**: Los Angeles, California
 * **Hobbies/Interests**:
+
   - Animating
   - Video games
   - Vloggging
   - Streaming
+
 * **Typical Day**:
+
   - School 8-3
   - Homework
   - Stream 6-8
   - Free Time (Video games/Animate)
   - Sleep
-* **Common Questions, Tasks, Frustrations:
+
+* **Common Questions, Tasks, Frustrations**:
+
   - How do you have enough time to animate, go to school, and stream?
+
 * **Interaction**:
+
   - Talks to fans through twitch chat
   - Twitter
+
 * **Attitude/Beliefs**:
+
   - Every day is a new day
+
 * **Needs**:
+
   - Adobe After Effects
   - Internet
   - Social Media
