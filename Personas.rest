@@ -176,3 +176,35 @@ Artist *(Ahalya)*
   - To be notified of new chorus battles early so that she can get started on drawing right away since it is very time-consuming.
   - To be able to easily connect with potential collaborators for upcoming chorus battles over one platform.
   - To showcase her best artwork to other people in the community in a place that is easy for others to find when searching for artists.
+
+Animator *(Vincent)*
+~~~~~~~~~~~~~~~~~~~~~
+.. image:: https://2.bp.blogspot.com/-6KCvQmWRupY/WbA4XrDCTJI/AAAAAAAAtng/76sjmm6NZ-Ap9wdiKY5f4WttwTOJfA9TwCEwYBhgL/s1600/kiko.jpg
+* **Name**: Kiko
+* **Job**: College student (Animation major)
+* **Age**: 21
+* **Income**: 0
+* **Location**: Los Angeles, California
+* **Hobbies/Interests**:
+  - Animating
+  - Video games
+  - Vloggging
+  - Streaming
+* **Typical Day**:
+  - School 8-3
+  - Homework
+  - Stream 6-8
+  - Free Time (Video games/Animate)
+  - Sleep
+* **Common Questions, Tasks, Frustrations:
+  - How do you have enough time to animate, go to school, and stream?
+* **Interaction**:
+  - Talks to fans through twitch chat
+  - Twitter
+* **Attitude/Beliefs**:
+  - Every day is a new day
+* **Needs**:
+  - Adobe After Effects
+  - Internet
+  - Social Media
+  - Twitch.tv
