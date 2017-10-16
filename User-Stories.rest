@@ -50,3 +50,18 @@ Singer (Ahalya)
 * As a singer, I want to display on the top of my profile a summary of my accomplishments so that I can better catch the eye of people looking to form teams.
 * As a singer, I want to be able to indicate whether I am currently seeking a group to join so that people can find me when searching for available singers to join their group.
 * As a singer, I want to be able to be notified of new competitions I might be interested in participating in and their deadlines so that I can start preparing my submission early. 
+
+Animator (Vincent)
+~~~~~~~~~~~~~~~~~~
+* As an Animator, I want to showcase a portfolio so that I can join a team.
+* As an Animator, I want to be able to message team leaders so that I can inquire about the team.
+* As an Animator, I want to have a chat system so that I can communicate within a team.
+* As an Animator, I want to have an icon on my profile to indicate that I am looking for a team so that teams can scout me.
+* As an Animator, I want to get notifications of upcoming competitions so that I can participate in them.
+* As an Animator, I want to have an achievements page on my profile so that others can see my milestones.
+* As an Animator, I want to have a highlights page on my profile so that others can quickly see highlights of my work.
+* As an Animator, I want to be able to show a snippet of my animation so that I can get feedback from other users.
+* As an Animator, I want instant feedback from team members so that I know they like how I am animating the video.
+* As an Animator, I want other uses to comment on my work so that I know what I am doing well and what I am doing not well. 
+* As an Animator, I want other people to rate me so that I have a feel of how well received my animations are.
+
