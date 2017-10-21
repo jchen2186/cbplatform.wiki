@@ -183,31 +183,35 @@ Animator *(Vincent)*
 * **Name**: Kiko
 * **Job**: College student (Animation major)
 * **Age**: 21
-* **Income**: 0
+* **Income**: $10,000/year
 * **Location**: Los Angeles, California
 * **Hobbies/Interests**:
 
   - Animating
   - Video games
+  - Watching Anime
   - Vloggging
   - Streaming
 
 * **Typical Day**:
 
-  - School 8-3
-  - Homework
+  - School 9-1
+  - Homework/Studies
   - Stream 6-8
-  - Free Time (Video games/Animate)
+  - Free Time for Hobbies
   - Sleep
 
 * **Common Questions, Tasks, Frustrations**:
 
-  - How do you have enough time to animate, go to school, and stream?
+  - Always gets asked, "How do you have enough time to animate, go to school, and stream?"
+  - Contacting other animators for collaborations
+  - Deciding what theme the animation would be
+  - If her animation is to her team's likings
 
 * **Interaction**:
 
-  - Talks to fans through twitch chat
-  - Twitter
+  - Talks to fans through Twitch chat and Twitter
+  - Talks to friends and team members through LINE
 
 * **Attitude/Beliefs**:
 
@@ -219,3 +223,5 @@ Animator *(Vincent)*
   - Internet
   - Social Media
   - Twitch.tv
+  - Anime
+  - Fan and Friend Interaction
