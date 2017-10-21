@@ -219,9 +219,6 @@ Animator *(Vincent)*
 
 * **Needs**:
 
-  - Adobe After Effects
-  - Internet
-  - Social Media
-  - Twitch.tv
-  - Anime
-  - Fan and Friend Interaction
+  - Fan and friend interaction
+  - A chorus battle platform
+  - A way to communicate with team members whether her animation is adequate or not
