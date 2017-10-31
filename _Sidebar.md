@@ -9,6 +9,6 @@ Designs
 * [Low Fidelity Wireframes](https://github.com/jchen2186/cbplatform/wiki/Low-Fidelity-Wireframes)
 
 Documentation
-* [Database Diagrams]
+* [Database Diagrams](https://github.com/jchen2186/cbplatform/wiki/Low-Fidelity-Wireframes)
 
 [Status Reports](https://github.com/jchen2186/cbplatform/wiki/Status-Reports)
