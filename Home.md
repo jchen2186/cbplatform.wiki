@@ -1,7 +1,4 @@
 # Chorus Battle Online Platform
-
-Here you can find a link for the Low-Fi Wireframes: [Wireframes](http://bit.ly/2gGkYGK)
-
 ## Team Members
 ### Scrum Master
 - Jane Chen
