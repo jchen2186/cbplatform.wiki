@@ -4,7 +4,7 @@
 - Jane Chen
 ### Product Owner
 - Jamie Fung
-### Scrum Members
+### Developers
 - Ahalya Sanjiv
 - James Wong
 - Vincent Yu
