@@ -1,4 +1,6 @@
 # Chorus Battle Online Platform
+[Live App](cbplatform.herokuapp.com)
+
 ## Team Members
 ### Scrum Master
 - Jane Chen
