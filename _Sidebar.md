@@ -10,5 +10,6 @@ Designs
 
 Documentation
 * [Database Models](https://github.com/jchen2186/cbplatform/wiki/Database-Models)
+* [User Documentation](https://github.com/jchen2186/cbplatform/wiki/User-Documentation)
 
 [Status Reports](https://github.com/jchen2186/cbplatform/wiki/Status-Reports)
